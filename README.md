@@ -28,16 +28,22 @@ Party invite sites make money from your guests. Seeya doesn't. It's free, has no
 
 ## Stack
 
-Open source, top to bottom.
+I build AI that runs in production, and the products around it.
 
 | Layer | Tools |
 | --- | --- |
-| **Languages** | TypeScript, Python, SQL |
-| **Web** | Next.js, React, Node.js, Tailwind CSS |
-| **Data** | PostgreSQL, Drizzle ORM, OpenSearch |
-| **Infra** | Docker, Linux, GitHub Actions |
-| **AI** | RAG pipelines, embeddings, vector search |
+| **Agents** | LangGraph, LangChain, MCP servers and tools, tool calling, multi-agent workflows, human-in-the-loop, context engineering |
+| **Models** | Claude, Qwen, OpenAI, AWS Bedrock, SageMaker, Hugging Face, fine-tuning |
+| **Inference** | vLLM, Ollama, llama.cpp, quantized open models, self-hosted GPUs, hybrid local and cloud routing |
+| **Retrieval** | RAG, embeddings, vector and semantic search, OpenSearch, enterprise knowledge bases |
+| **Evals & LLMOps** | Golden-set evals, Langfuse, MLflow, guardrails, AI security testing |
+| **Data** | BigQuery, dbt, ClickHouse, PostgreSQL, semantic layers, pandas, NumPy |
+| **Languages** | Python, TypeScript, Go, Java, SQL |
+| **Product** | Next.js, React, FastAPI, Tailwind CSS, shadcn/ui, Drizzle ORM, Better Auth |
+| **Cloud & infra** | AWS, GCP, Vercel, Docker, Linux, GitHub Actions |
 | **Testing** | Vitest, ESLint |
+
+More at **[rithe.sh](https://rithe.sh)**.
 
 ## Say hi
 
