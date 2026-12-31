@@ -26,9 +26,9 @@ Party invite sites make money from your guests. Seeya doesn't. It's free, has no
 
 **[Use it free at seeya.events](https://seeya.events)** · **[Self-host it](https://github.com/rithesh-commits/seeya-oss#quick-start)** · **[Contribute](https://github.com/rithesh-commits/seeya-oss/blob/main/CONTRIBUTING.md)**
 
-## Stack
+## `pip freeze > brain.txt`
 
-I build AI that runs in production, and the products around it.
+Everything I reach for when the coffee kicks in.
 
 | Layer | Tools |
 | --- | --- |
@@ -47,6 +47,6 @@ I build AI that runs in production, and the products around it.
 
 More at **[rithe.sh](https://rithe.sh)**.
 
-## Say hi
+## `ping rithesh`
 
 Found a bug or have an idea for Seeya? [Open an issue](https://github.com/rithesh-commits/seeya-oss/issues/new/choose), I read every one.
