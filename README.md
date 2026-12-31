@@ -26,15 +26,18 @@ Party invite sites make money from your guests. Seeya doesn't. It's free, has no
 
 **[Use it free at seeya.events](https://seeya.events)** · **[Self-host it](https://github.com/rithesh-commits/seeya-oss#quick-start)** · **[Contribute](https://github.com/rithesh-commits/seeya-oss/blob/main/CONTRIBUTING.md)**
 
-## What I work with
+## Stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+Open source, top to bottom.
+
+| Layer | Tools |
+| --- | --- |
+| **Languages** | TypeScript, Python, SQL |
+| **Web** | Next.js, React, Node.js, Tailwind CSS |
+| **Data** | PostgreSQL, Drizzle ORM, OpenSearch |
+| **Infra** | Docker, Linux, GitHub Actions |
+| **AI** | RAG pipelines, embeddings, vector search |
+| **Testing** | Vitest, ESLint |
 
 ## Say hi
 
