@@ -6,7 +6,7 @@ Coffee, build, AI, repeat.<br>
 Right now I'm building **[seeya!](https://seeya.events)**, the open source Evite alternative.
 
 [![Try seeya.events](https://img.shields.io/badge/try-seeya.events-ff6b2c?style=for-the-badge)](https://seeya.events)
-[![Star seeya-oss](https://img.shields.io/github/stars/rithesh-commits/seeya-oss?style=for-the-badge&logo=github&label=star%20seeya-oss&color=24143d)](https://github.com/rithesh-commits/seeya-oss)
+[![Star seeya-oss](https://img.shields.io/github/stars/rithedotsh/seeya-oss?style=for-the-badge&logo=github&label=star%20seeya-oss&color=24143d)](https://github.com/rithedotsh/seeya-oss)
 
 </div>
 
@@ -14,7 +14,7 @@ Right now I'm building **[seeya!](https://seeya.events)**, the open source Evite
 
 ## seeya! · the open source Evite alternative
 
-<a href="https://github.com/rithesh-commits/seeya-oss"><img src="https://raw.githubusercontent.com/rithesh-commits/seeya-oss/main/docs/media/hero.gif" alt="A guest opens an animated invite and replies, guests share photos, and the TV runs a slideshow and a baby photo game" width="100%"></a>
+<a href="https://github.com/rithedotsh/seeya-oss"><img src="https://raw.githubusercontent.com/rithedotsh/seeya-oss/main/docs/media/hero.gif" alt="A guest opens an animated invite and replies, guests share photos, and the TV runs a slideshow and a baby photo game" width="100%"></a>
 
 Party invite sites make money from your guests. Seeya doesn't. It's free, has no ads, and you can read it, change it and run it yourself.
 
@@ -24,7 +24,7 @@ Party invite sites make money from your guests. Seeya doesn't. It's free, has no
 - **TV slideshow and party games** played on everyone's phones
 - **Your guests' data stays yours.** No tracking, no data sales, and you can self-host it with Docker
 
-**[Use it free at seeya.events](https://seeya.events)** · **[Self-host it](https://github.com/rithesh-commits/seeya-oss#quick-start)** · **[Contribute](https://github.com/rithesh-commits/seeya-oss/blob/main/CONTRIBUTING.md)**
+**[Use it free at seeya.events](https://seeya.events)** · **[Self-host it](https://github.com/rithedotsh/seeya-oss#quick-start)** · **[Contribute](https://github.com/rithedotsh/seeya-oss/blob/main/CONTRIBUTING.md)**
 
 ## `pip freeze > brain.txt`
 
@@ -49,4 +49,4 @@ More at **[rithe.sh](https://rithe.sh)**.
 
 ## `ping rithesh`
 
-Found a bug or have an idea for Seeya? [Open an issue](https://github.com/rithesh-commits/seeya-oss/issues/new/choose), I read every one.
+Found a bug or have an idea for Seeya? [Open an issue](https://github.com/rithedotsh/seeya-oss/issues/new/choose), I read every one.
