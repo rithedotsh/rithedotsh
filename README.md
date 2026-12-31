@@ -32,15 +32,17 @@ I build AI that runs in production, and the products around it.
 
 | Layer | Tools |
 | --- | --- |
-| **Agents** | LangGraph, LangChain, MCP servers and tools, tool calling, multi-agent workflows, human-in-the-loop, context engineering |
+| **Agents** | LangGraph, LangChain, LlamaIndex, CrewAI, DSPy, Pydantic AI, OpenAI Agents SDK, Vercel AI SDK, MCP servers and tools, tool calling, multi-agent workflows, human-in-the-loop, context engineering |
 | **Models** | Claude, Qwen, OpenAI, AWS Bedrock, SageMaker, Hugging Face, fine-tuning |
-| **Inference** | vLLM, Ollama, llama.cpp, quantized open models, self-hosted GPUs, hybrid local and cloud routing |
-| **Retrieval** | RAG, embeddings, vector and semantic search, OpenSearch, enterprise knowledge bases |
-| **Evals & LLMOps** | Golden-set evals, Langfuse, MLflow, guardrails, AI security testing |
-| **Data** | BigQuery, dbt, ClickHouse, PostgreSQL, semantic layers, pandas, NumPy |
+| **Audio AI** | Whisper, Demucs, Suno, Udio |
+| **Inference** | vLLM, Ollama, llama.cpp, quantized open models, NVIDIA Triton, TensorRT-LLM, NIM, Ray, self-hosted GPUs, hybrid local and cloud routing |
+| **Retrieval** | RAG, embeddings, vector and semantic search, pgvector, Qdrant, Chroma, Pinecone, OpenSearch, enterprise knowledge bases |
+| **Evals & LLMOps** | Golden-set evals, Ragas, DeepEval, promptfoo, Langfuse, MLflow, guardrails, AI security testing |
+| **Data** | BigQuery, dbt, ClickHouse, PostgreSQL, Supabase, Neon, Redis, Kafka, Airflow, semantic layers, pandas, NumPy |
 | **Languages** | Python, TypeScript, Go, Java, SQL |
 | **Product** | Next.js, React, FastAPI, Tailwind CSS, shadcn/ui, Drizzle ORM, Better Auth |
-| **Cloud & infra** | AWS, GCP, Vercel, Docker, Linux, GitHub Actions |
+| **Cloud & infra** | AWS, GCP, Vercel, Docker, Kubernetes, Terraform, Linux, GitHub Actions |
+| **AI pair programming** | Claude Code, Cursor |
 | **Testing** | Vitest, ESLint |
 
 More at **[rithe.sh](https://rithe.sh)**.
