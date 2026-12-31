@@ -2,8 +2,8 @@
 
 ### Hi, I'm Rithesh
 
-I build software people actually use. Right now that's **[seeya!](https://seeya.events)**,<br>
-an open source party invite app that people actually reply to.
+Coffee, build, AI, repeat.<br>
+Right now I'm building **[seeya!](https://seeya.events)**, the open source Evite alternative.
 
 [![Try seeya.events](https://img.shields.io/badge/try-seeya.events-ff6b2c?style=for-the-badge)](https://seeya.events)
 [![Star seeya-oss](https://img.shields.io/github/stars/rithesh-commits/seeya-oss?style=for-the-badge&logo=github&label=star%20seeya-oss&color=24143d)](https://github.com/rithesh-commits/seeya-oss)
